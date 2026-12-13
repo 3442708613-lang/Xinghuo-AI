@@ -1,9 +1,13 @@
 {
-  "version": "1.0.0",
-  "date": "",
-  "title": "",
-  "notes": [],
-  "download": "",
-  "size": "",
+  "version": "1.0.2",
+  "date": "2026-12-13",
+  "title": "界面统一与更新修复",
+  "notes": [
+    "设置菜单统一命名：视频设置 / LLM设置 / skill设置",
+    "修复安装包缺失推荐算力广告图的问题",
+    "优化导出画质，默认按原片分辨率导出"
+  ],
+  "download": "https://pan.quark.cn/s/e4521fdf7436",
+  "size": "约 987 MB",
   "mandatory": false
 }
